@@ -1,0 +1,127 @@
+body {
+    margin: 0;
+    font-family: Arial;
+    display: flex;
+}
+
+/* SIDEBAR */
+.sidebar {
+    width: 200px;
+    background: #2c2c2c;
+    color: white;
+    height: 100vh;
+}
+.sidebar a {
+    display: block;
+    padding: 15px;
+    color: white;
+    text-decoration: none;
+}
+.sidebar a:hover {
+    background: #444;
+}
+
+/* MAIN */
+.main {
+    flex: 1;
+    padding: 20px;
+}
+
+/* CARD */
+.card {
+    border: 2px solid black;
+    padding: 10px;
+    width: 200px;
+    margin-bottom: 20px;
+}
+
+/* TABLE */
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+th, td {
+    border: 1px solid black;
+    padding: 8px;
+}
+th {
+    background: black;
+    color: white;
+}
+
+/* FORM */
+input {
+    padding: 8px;
+    margin: 5px;
+}
+button {
+    padding: 8px 12px;
+}
+
+/* DEVELOPERS */
+.container {
+    display: flex;
+    gap: 20px;
+}
+.card img {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+/* LOGIN */
+.login-body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+.login-box {
+    background: white;
+    padding: 30px;
+    border: 1px solid #ccc;
+}
+.error {
+    color: red;
+}
+
+/* BUTTONS */
+.btn {
+    padding: 6px 12px;
+    text-decoration: none;
+    color: white;
+    border-radius: 4px;
+    font-size: 14px;
+}
+
+/* EDIT = GREEN */
+.btn-edit {
+    background: #28a745;
+}
+
+/* DELETE = RED */
+.btn-delete {
+    background: #dc3545;
+}
+
+/* HOVER EFFECT */
+.btn:hover {
+    opacity: 0.8;
+}
+
+/* UPDATE FORM DESIGN */
+.form-box {
+    background: white;
+    padding: 20px;
+    border: 1px solid #ccc;
+    width: 300px;
+    margin-left: 570px;
+}
+
+.form-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
